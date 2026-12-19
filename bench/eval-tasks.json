@@ -83,9 +83,9 @@
     "id": 11,
     "prompt": "Помоги мне создать дизайн-токены и систему компонентов для нашего проекта",
     "expected": "design-system",
-    "acceptable": ["ui-styling"],
+    "acceptable": [],
     "kind": "ambiguous",
-    "note": "Оба скила связаны с дизайном, но с разными фокусами"
+    "note": "Прямая задача по дизайновой системе и токенам"
   },
   {
     "id": 12,
@@ -259,9 +259,9 @@
     "id": 33,
     "prompt": "Нужно сделать красивый интерфейс с использованием Tailwind CSS",
     "expected": "ui-styling",
-    "acceptable": [],
-    "kind": "clear",
-    "note": "Прямая задача по стилизации UI"
+    "acceptable": ["impeccable", "ui-ux-pro-max", "design"],
+    "kind": "ambiguous",
+    "note": "Все скила подходят для UI дизайна, но с разными акцентами"
   },
   {
     "id": 34,

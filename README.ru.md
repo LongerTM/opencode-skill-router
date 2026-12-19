@@ -8,7 +8,7 @@
 
 ## Проблема
 
-OpenCode 2.6+ вставляет все установленные скилы (имя + полное описание) в системный промпт на каждый запрос. С 87 скилами (superpowers, caveman, ponytail, understand и т.д.) это примерно **20 200 символов (~5,6k токенов) на каждый запрос** и плоский список из 87 строк с сильными пересечениями: 12 скилов `understand-*`, 11 — `caveman-*`, 7 — `ponytail-*`, четыре скила про ревью. Модель выбирает из длинного списка почти одинаковых соседей, и каждый новый скил утяжеляет промпт.
+OpenCode 2.6+ вставляет все установленные скилы (имя + полное описание) в системный промпт на каждый запрос. С 87 скилами (superpowers, caveman, ponytail, understand и т.д.) это примерно **20 200 символов (~5,6k токенов) на каждый запрос** и плоский список из 87 строк с сильными пересечениями: 9 скилов `understand-*`, 12 — `caveman-*`, 6 — `ponytail-*`, шесть скилов со словом review в имени. Модель выбирает из длинного списка почти одинаковых соседей, и каждый новый скил утяжеляет промпт.
 
 ## Что делает
 
@@ -51,7 +51,7 @@ Skills are grouped by purpose with short tags. Before non-trivial work, call ski
 `skill_search` по запросу отдаёт полные описания:
 
 ```text
-Found 3 skills for "landing page design":
+Found 3 skill(s) for "landing page design":
 1. design (id: design) — Design & UI — brand, UI systems
    Comprehensive design skill: brand identity, design tokens, UI styling…
    Load: call the skill tool with this skill's id.

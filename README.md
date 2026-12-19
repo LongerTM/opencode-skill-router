@@ -6,7 +6,7 @@ One file (`skill-router.js`), zero runtime dependencies, no network, MIT.
 
 ## The problem
 
-OpenCode 2.6+ injects every installed skill (name + full description) into the system prompt on every request. With 87 skills installed (superpowers, caveman, ponytail, understand packs, etc.) that is about **20,200 characters (~5.6k tokens) per request** and a flat list of 87 lines with heavy overlap: 12 `understand-*` skills, 11 `caveman-*` skills, 7 `ponytail-*` skills, four review skills. The model has to pick from a long list of near-duplicates, and every extra skill makes the prompt heavier.
+OpenCode 2.6+ injects every installed skill (name + full description) into the system prompt on every request. With 87 skills installed (superpowers, caveman, ponytail, understand packs, etc.) that is about **20,200 characters (~5.6k tokens) per request** and a flat list of 87 lines with heavy overlap: 9 `understand-*` skills, 12 `caveman-*` skills, 6 `ponytail-*` skills, six skills with `review` in the name. The model has to pick from a long list of near-duplicates, and every extra skill makes the prompt heavier.
 
 ## What it does
 
@@ -49,7 +49,7 @@ Skills are grouped by purpose with short tags. Before non-trivial work, call ski
 `skill_search` returns the full descriptions on demand:
 
 ```text
-Found 3 skills for "landing page design":
+Found 3 skill(s) for "landing page design":
 1. design (id: design) — Design & UI — brand, UI systems
    Comprehensive design skill: brand identity, design tokens, UI styling…
    Load: call the skill tool with this skill's id.
