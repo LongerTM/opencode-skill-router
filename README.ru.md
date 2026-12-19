@@ -1,10 +1,15 @@
 # opencode-skill-router
 
+[![Tests](https://github.com/LongerTM/opencode-skill-router/actions/workflows/tests.yml/badge.svg)](https://github.com/LongerTM/opencode-skill-router/actions/workflows/tests.yml)
+[![OpenCode 2.6+](https://img.shields.io/badge/OpenCode-2.6%2B-blue)](https://opencode.ai)
+[![Node 20+](https://img.shields.io/badge/Node-20%2B-339933)](https://nodejs.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+[English](README.md) | **Русский**
+
 Плагин для OpenCode: заменяет многословный каталог установленных скилов в системном промпте компактным сгруппированным индексом и добавляет инструмент `skill_search` для получения полных описаний по запросу.
 
 Один файл (`skill-router.js`), ноль runtime-зависимостей, без сети, MIT.
-
-[English](README.md) | **Русский**
 
 ## Проблема
 
@@ -69,6 +74,20 @@ Found 3 skill(s) for "landing page design":
 ## Установка
 
 Скопируйте `skill-router.js` в `~/.config/opencode/plugins/skill-router.js` и перезапустите OpenCode.
+
+Или установите последнюю версию с GitHub одной командой:
+
+**PowerShell (Windows):**
+
+```powershell
+irm https://raw.githubusercontent.com/LongerTM/opencode-skill-router/main/scripts/install-remote.ps1 | iex
+```
+
+**bash (macOS/Linux):**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/LongerTM/opencode-skill-router/main/scripts/install-remote.sh | bash
+```
 
 Или скриптами из репозитория:
 

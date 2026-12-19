@@ -1,5 +1,12 @@
 # opencode-skill-router
 
+[![Tests](https://github.com/LongerTM/opencode-skill-router/actions/workflows/tests.yml/badge.svg)](https://github.com/LongerTM/opencode-skill-router/actions/workflows/tests.yml)
+[![OpenCode 2.6+](https://img.shields.io/badge/OpenCode-2.6%2B-blue)](https://opencode.ai)
+[![Node 20+](https://img.shields.io/badge/Node-20%2B-339933)](https://nodejs.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+**English** | [Русский](README.ru.md)
+
 OpenCode plugin that replaces the verbose skill catalog in the system prompt with a compact grouped index and adds a `skill_search` tool for on-demand full descriptions.
 
 One file (`skill-router.js`), zero runtime dependencies, no network, MIT.
@@ -67,6 +74,20 @@ Local data lives in `~/.config/opencode/skill-router/`: `config.json`, `ledger.j
 ## Installation
 
 Copy `skill-router.js` to `~/.config/opencode/plugins/skill-router.js` and restart OpenCode.
+
+Or install the latest version from GitHub with one command:
+
+**PowerShell (Windows):**
+
+```powershell
+irm https://raw.githubusercontent.com/LongerTM/opencode-skill-router/main/scripts/install-remote.ps1 | iex
+```
+
+**bash (macOS/Linux):**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/LongerTM/opencode-skill-router/main/scripts/install-remote.sh | bash
+```
 
 Or use the scripts from this repository:
 
