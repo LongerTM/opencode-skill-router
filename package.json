@@ -2,6 +2,27 @@
   "name": "opencode-skill-router",
   "version": "0.1.0",
   "private": true,
+  "description": "OpenCode plugin: compact grouped skill catalog in the system prompt plus a skill_search tool for on-demand full skill descriptions.",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "agent-skills",
+    "skills",
+    "ai-agents",
+    "prompt-optimization",
+    "context-engineering",
+    "bm25",
+    "token-economy"
+  ],
+  "homepage": "https://github.com/LongerTM/opencode-skill-router#readme",
+  "bugs": {
+    "url": "https://github.com/LongerTM/opencode-skill-router/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LongerTM/opencode-skill-router.git"
+  },
+  "author": "LongerTM",
   "type": "module",
   "main": "./skill-router.js",
   "exports": "./skill-router.js",
