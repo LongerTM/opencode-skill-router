@@ -1,0 +1,35 @@
+Skills provide specialized instructions and workflows for specific tasks.
+Use the skill tool to load a skill when a task matches its description.
+The user may also invoke a skill directly. When that happens, its instructions appear in the conversation as a <skill_content> block, the same shape the skill tool returns. A skill that is already present this way does not need to be invoked again.
+<available_skills>
+  <skill>
+    <id>design</id>
+    <name>design</name>
+    <description>Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads.</description>
+  </skill>
+  <skill>
+    <id>brand</id>
+    <name>brand</name>
+    <description>Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.</description>
+  </skill>
+  <skill>
+    <id>debugging-and-error-recovery</id>
+    <name>debugging-and-error-recovery</name>
+    <description>Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic approach to finding and fixing the root cause rather than guessing. Use when asked what broke, why a test started failing, or why code throws, even when the diff, the function, or the stack trace is pasted inline and the cause looks obvious from reading it.</description>
+  </skill>
+  <skill>
+    <id>code-review-and-quality</id>
+    <name>code-review-and-quality</name>
+    <description>Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters the main branch. Use when asked to review a diff or a pull request, even when the diff is pasted inline and the review looks quick to do from reading it.</description>
+  </skill>
+  <skill>
+    <id>planning-and-task-breakdown</id>
+    <name>planning-and-task-breakdown</name>
+    <description>Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scope, or when parallel work is possible.</description>
+  </skill>
+  <skill>
+    <id>test-driven-development</id>
+    <name>test-driven-development</name>
+    <description>Use when implementing any feature or bugfix, before writing implementation code</description>
+  </skill>
+</available_skills>

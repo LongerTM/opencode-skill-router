@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "prompt": "Нужно проверить доступность сайта для слабовидящих перед запуском в продакшн",
+    "expected": "accessibility-engineering",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Явная задача по аудиту доступности"
+  },
+  {
+    "id": 2,
+    "prompt": "Помоги мне спроектировать REST API для нового микросервиса",
+    "expected": "api-and-interface-design",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Задача по проектированию API"
+  },
+  {
+    "id": 3,
+    "prompt": "Нужно создать баннер для LinkedIn с нашим новым продуктом",
+    "expected": "banner-design",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по дизайну баннера"
+  },
+  {
+    "id": 4,
+    "prompt": "Помоги сформулировать голос бренда и тональность для нашего стартапа",
+    "expected": "brand",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Задача по брендингу"
+  },
+  {
+    "id": 5,
+    "prompt": "Нужно протестировать интерфейс в Chrome и проверить консоль на ошибки",
+    "expected": "browser-testing-with-devtools",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Явная задача по тестированию в браузере"
+  },
+  {
+    "id": 6,
+    "prompt": "Проведи код-ревью моего нового компонента React",
+    "expected": "code-review-and-quality",
+    "acceptable": ["ponytail-review"],
+    "kind": "ambiguous",
+    "note": "Оба скила подходят для код-ревью, но ponytail-review более общий"
+  },
+  {
+    "id": 7,
+    "prompt": "Помоги упростить этот сложный код, сделать его более читаемым",
+    "expected": "code-simplification",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по упрощению кода"
+  },
+  {
+    "id": 8,
+    "prompt": "Нужно настроить CI/CD пайплайн для автоматического деплоя на staging",
+    "expected": "ci-cd-and-automation",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Явная задача по настройке CI/CD"
+  },
+  {
+    "id": 9,
+    "prompt": "Помоги мне разобраться, почему тесты начали падать после моего изменения",
+    "expected": "debugging-and-error-recovery",
+    "acceptable": ["systematic-debugging", "surgical-patch"],
+    "kind": "ambiguous",
+    "note": "Все три скила подходят для отладки, но с разными акцентами"
+  },
+  {
+    "id": 10,
+    "prompt": "Нужно мигрировать базу данных на новую схему без простоя",
+    "expected": "deprecation-and-migration",
+    "acceptable": ["migration"],
+    "kind": "ambiguous",
+    "note": "Оба скила подходят для миграций, но с разными подходами"
+  },
+  {
+    "id": 11,
+    "prompt": "Помоги мне создать дизайн-токены и систему компонентов для нашего проекта",
+    "expected": "design-system",
+    "acceptable": ["ui-styling"],
+    "kind": "ambiguous",
+    "note": "Оба скила связаны с дизайном, но с разными фокусами"
+  },
+  {
+    "id": 12,
+    "prompt": "Нужно переработать весь UI сайта, сделать его современным и доступным",
+    "expected": "design",
+    "acceptable": ["frontend-ui-engineering", "impeccable"],
+    "kind": "ambiguous",
+    "note": "Все три скила подходят для UI дизайна, но с разными подходами"
+  },
+  {
+    "id": 13,
+    "prompt": "Запиши архитектурное решение о выборе микросервисной архитектуры",
+    "expected": "documentation-and-adrs",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по документированию архитектурных решений"
+  },
+  {
+    "id": 14,
+    "prompt": "Мне нужно проверить все предположения перед тем, как начать реализацию сложной фичи",
+    "expected": "doubt-driven-development",
+    "acceptable": ["interview-me"],
+    "kind": "ambiguous",
+    "note": "Оба скила связаны с проверкой предположений, но разными методами"
+  },
+  {
+    "id": 15,
+    "prompt": "Помоги мне создать красивый и отзывчивый интерфейс для мобильного приложения",
+    "expected": "frontend-ui-engineering",
+    "acceptable": ["ui-ux-pro-max", "impeccable"],
+    "kind": "ambiguous",
+    "note": "Все три скила подходят для frontend разработки"
+  },
+  {
+    "id": 16,
+    "prompt": "Нужно настроить git workflow для команды из 10 разработчиков",
+    "expected": "git-workflow-and-versioning",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Явная задача по настройке git workflow"
+  },
+  {
+    "id": 17,
+    "prompt": "Помоги мне улучшить идею для нового продукта, сделать ее более конкретной",
+    "expected": "idea-refine",
+    "acceptable": ["brainstorming"],
+    "kind": "ambiguous",
+    "note": "Оба скила связаны с работой с идеями, но на разных этапах"
+  },
+  {
+    "id": 18,
+    "prompt": "Нужно улучшить UI нашего дашборда, сделать его более удобным",
+    "expected": "impeccable",
+    "acceptable": ["ui-ux-pro-max", "design"],
+    "kind": "ambiguous",
+    "note": "Все три скила подходят для улучшения UI"
+  },
+  {
+    "id": 19,
+    "prompt": "Реализуй эту фичу постепенно, по частям, с проверкой на каждом шаге",
+    "expected": "incremental-implementation",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по incremental реализации"
+  },
+  {
+    "id": 20,
+    "prompt": "Мне кажется, я не понимаю, чего на самом деле хочет заказчик",
+    "expected": "interview-me",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по извлечению реальных требований"
+  },
+  {
+    "id": 21,
+    "prompt": "Перед тем как править код, нужно разобраться, почему вообще что-то сломалось",
+    "expected": "investigate-first",
+    "acceptable": ["debugging-and-error-recovery"],
+    "kind": "ambiguous",
+    "note": "Оба скила подходят для диагностики, но с разными подходами"
+  },
+  {
+    "id": 22,
+    "prompt": "Нужно построить MVP продукта быстро, без лишнего функционала",
+    "expected": "lean-build",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по lean разработке"
+  },
+  {
+    "id": 23,
+    "prompt": "Помоги мне проанализировать производительность запросов к базе данных",
+    "expected": "performance-optimization",
+    "acceptable": ["observability-and-instrumentation"],
+    "kind": "ambiguous",
+    "note": "Оба скила связаны с производительностью, но с разными акцентами"
+  },
+  {
+    "id": 24,
+    "prompt": "Разбей эту большую задачу на маленькие, выполнимые шаги",
+    "expected": "planning-and-task-breakdown",
+    "acceptable": ["writing-plans"],
+    "kind": "ambiguous",
+    "note": "Оба скила связаны с планированием, но с разными подходами"
+  },
+  {
+    "id": 25,
+    "prompt": "Проведи аудит всего репозитория на предмет багов и проблем",
+    "expected": "ponytail-audit",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по аудиту кода"
+  },
+  {
+    "id": 26,
+    "prompt": "Нужно безопасно рефакторить этот код, сохранив все тесты",
+    "expected": "safe-refactor",
+    "acceptable": ["code-simplification"],
+    "kind": "ambiguous",
+    "note": "Оба скила подходят для рефакторинга, но с разными акцентами"
+  },
+  {
+    "id": 27,
+    "prompt": "Проверь безопасность входа пользователя и обработку данных",
+    "expected": "security-and-hardening",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по проверке безопасности"
+  },
+  {
+    "id": 28,
+    "prompt": "Нужно подготовить проект к релизу в продакшн",
+    "expected": "shipping-and-launch",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по подготовке к релизу"
+  },
+  {
+    "id": 29,
+    "prompt": "Помоги мне реализовать эту фичу строго по документации фреймворка",
+    "expected": "source-driven-development",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по реализации по документации"
+  },
+  {
+    "id": 30,
+    "prompt": "Мне нужно написать спецификацию для новой фичи перед началом разработки",
+    "expected": "spec-driven-development",
+    "acceptable": ["writing-plans"],
+    "kind": "ambiguous",
+    "note": "Оба скила связаны с написанием спецификаций, но с разными целями"
+  },
+  {
+    "id": 31,
+    "prompt": "Нужно быстро починить этот баг, не затронув остальной функционал",
+    "expected": "surgical-patch",
+    "acceptable": ["debugging-and-error-recovery"],
+    "kind": "ambiguous",
+    "note": "Оба скила подходят для исправления багов, но с разными подходами"
+  },
+  {
+    "id": 32,
+    "prompt": "Помоги мне написать тесты для этой функции перед реализацией",
+    "expected": "test-driven-development",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по TDD"
+  },
+  {
+    "id": 33,
+    "prompt": "Нужно сделать красивый интерфейс с использованием Tailwind CSS",
+    "expected": "ui-styling",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по стилизации UI"
+  },
+  {
+    "id": 34,
+    "prompt": "Помоги мне создать презентацию для инвесторов с графиками и графиками",
+    "expected": "slides",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по созданию презентаций"
+  },
+  {
+    "id": 35,
+    "prompt": "Мне нужно просто написать код для этой задачи, без лишних рассуждений",
+    "expected": null,
+    "acceptable": [],
+    "kind": "no-skill",
+    "note": "Прямое указание на написание кода без использования скилов"
+  },
+  {
+    "id": 36,
+    "prompt": "Привет, как дела? Нужно просто поговорить о проекте",
+    "expected": null,
+    "acceptable": [],
+    "kind": "no-skill",
+    "note": "Простое общение без конкретной задачи для скила"
+  },
+  {
+    "id": 37,
+    "prompt": "Помоги мне настроить окружение для разработки",
+    "expected": "context-engineering",
+    "acceptable": ["using-git-worktrees"],
+    "kind": "ambiguous",
+    "note": "Оба скила связаны с настройкой окружения, но с разными целями"
+  },
+  {
+    "id": 38,
+    "prompt": "Нужно проанализировать кодовую базу, чтобы понять её архитектуру",
+    "expected": "understand",
+    "acceptable": ["understand-domain", "understand-explain"],
+    "kind": "ambiguous",
+    "note": "Все три скила подходят для анализа кодовой базы, но с разными фокусами"
+  },
+  {
+    "id": 39,
+    "prompt": "Помоги мне создать новый скилл для команды",
+    "expected": "writing-skills",
+    "acceptable": [],
+    "kind": "clear",
+    "note": "Прямая задача по созданию скиллов"
+  },
+  {
+    "id": 40,
+    "prompt": "Мне нужно проверить, что моя работа полностью готова к сдаче",
+    "expected": "verify-and-stop",
+    "acceptable": ["verification-before-completion"],
+    "kind": "ambiguous",
+    "note": "Оба скила подходят для проверки готовности работы"
+  }
+]

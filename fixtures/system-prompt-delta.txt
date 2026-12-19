@@ -1,0 +1,15 @@
+SYSTEM HEADER
+New skills are available in addition to those previously listed:
+  <skill>
+    <id>brand-new</id>
+    <name>brand-new</name>
+    <description>Helps with brand new widgets and tinkering.</description>
+  </skill>
+The following skills have changed. Each entry replaces the previously listed skill with the same ID:
+  <skill>
+    <id>changed-one</id>
+    <name>changed-one</name>
+    <description>Now with more systematic debugging and error recovery.</description>
+  </skill>
+The following skill IDs are no longer available and must not be used: removed-skill.
+SYSTEM FOOTER

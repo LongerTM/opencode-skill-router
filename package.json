@@ -1,0 +1,22 @@
+{
+  "name": "opencode-skill-router",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./skill-router.js",
+  "exports": "./skill-router.js",
+  "files": [
+    "skill-router.js",
+    "README.md",
+    "README.ru.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check skill-router.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,164 @@
+{
+  "groups": [
+    {
+      "id": "design-ui",
+      "title_en": "Design & UI",
+      "title_ru": "Дизайн и UI",
+      "skills": [
+        { "name": "design", "tag": "brand, UI systems" },
+        { "name": "brand", "tag": "voice, visual identity" },
+        { "name": "design-system", "tag": "tokens, components" },
+        { "name": "banner-design", "tag": "social ads, banners" },
+        { "name": "ui-styling", "tag": "shadcn, Tailwind" },
+        { "name": "ui-ux-pro-max", "tag": "interfaces, responsive" },
+        { "name": "frontend-ui-engineering", "tag": "production UI, a11y" },
+        { "name": "impeccable", "tag": "interfaces, polish" },
+        { "name": "accessibility-engineering", "tag": "WCAG, screen readers" },
+        { "name": "slides", "tag": "presentations, charts" }
+      ]
+    },
+    {
+      "id": "caveman-family",
+      "title_en": "Caveman Family",
+      "title_ru": "Семейство Caveman",
+      "skills": [
+        { "name": "caveman", "tag": "terse mode, efficiency" },
+        { "name": "caveman-commit", "tag": "Conventional Commits" },
+        { "name": "caveman-compress", "tag": "memory compression" },
+        { "name": "caveman-discover", "tag": "workflow analysis" },
+        { "name": "caveman-evidence-review", "tag": "cost optimization" },
+        { "name": "caveman-explore", "tag": "repo scanning" },
+        { "name": "caveman-help", "tag": "quick reference" },
+        { "name": "caveman-learn", "tag": "token optimization" },
+        { "name": "caveman-manage", "tag": "experiment control" },
+        { "name": "caveman-optimize", "tag": "performance tuning" },
+        { "name": "caveman-review", "tag": "code review" },
+        { "name": "caveman-setup", "tag": "observability setup" },
+        { "name": "caveman-stats", "tag": "usage tracking" },
+        { "name": "megacave", "tag": "advanced features" },
+        { "name": "ultracave", "tag": "premium features" }
+      ]
+    },
+    {
+      "id": "ponytail-family",
+      "title_en": "Ponytail Family",
+      "title_ru": "Семейство Ponytail",
+      "skills": [
+        { "name": "ponytail", "tag": "minimal solutions" },
+        { "name": "ponytail-audit", "tag": "codebase analysis" },
+        { "name": "ponytail-debt", "tag": "technical debt" },
+        { "name": "ponytail-gain", "tag": "savings measurement" },
+        { "name": "ponytail-help", "tag": "quick reference" },
+        { "name": "ponytail-review", "tag": "quality review" },
+        { "name": "ponytail-task-to-pr", "tag": "pull requests" }
+      ]
+    },
+    {
+      "id": "understand-family",
+      "title_en": "Understand Family",
+      "title_ru": "Семейство Understand",
+      "skills": [
+        { "name": "understand", "tag": "codebase analysis" },
+        { "name": "understand-chat", "tag": "knowledge queries" },
+        { "name": "understand-dashboard", "tag": "visualization" },
+        { "name": "understand-diff", "tag": "change analysis" },
+        { "name": "understand-domain", "tag": "business knowledge" },
+        { "name": "understand-explain", "tag": "deep analysis" },
+        { "name": "understand-figma", "tag": "design analysis" },
+        { "name": "understand-knowledge", "tag": "wiki analysis" },
+        { "name": "understand-onboard", "tag": "team onboarding" },
+        { "name": "understand-publish", "tag": "knowledge sharing" }
+      ]
+    },
+    {
+      "id": "debugging-quality",
+      "title_en": "Debugging & Quality",
+      "title_ru": "Отладка и Качество",
+      "skills": [
+        { "name": "debugging-and-error-recovery", "tag": "root cause analysis" },
+        { "name": "investigate-first", "tag": "failure diagnosis" },
+        { "name": "systematic-debugging", "tag": "bug investigation" },
+        { "name": "surgical-patch", "tag": "precise fixes" },
+        { "name": "security-and-hardening", "tag": "vulnerability protection" },
+        { "name": "browser-testing-with-devtools", "tag": "DOM inspection" },
+        { "name": "verification-before-completion", "tag": "validation checks" },
+        { "name": "verify-and-stop", "tag": "focused verification" }
+      ]
+    },
+    {
+      "id": "code-review-safety",
+      "title_en": "Code Review & Safety",
+      "title_ru": "Ревью и Безопасность",
+      "skills": [
+        { "name": "code-review-and-quality", "tag": "multi-axis review" },
+        { "name": "code-simplification", "tag": "code clarity" },
+        { "name": "receiving-code-review", "tag": "feedback handling" },
+        { "name": "requesting-code-review", "tag": "review requests" },
+        { "name": "safe-refactor", "tag": "structural changes" },
+        { "name": "test-driven-development", "tag": "test-first approach" }
+      ]
+    },
+    {
+      "id": "development-process",
+      "title_en": "Development Process",
+      "title_ru": "Процесс Разработки",
+      "skills": [
+        { "name": "planning-and-task-breakdown", "tag": "task decomposition" },
+        { "name": "spec-driven-development", "tag": "requirements specification" },
+        { "name": "writing-plans", "tag": "implementation planning" },
+        { "name": "writing-skills", "tag": "skill creation" },
+        { "name": "incremental-implementation", "tag": "step-by-step delivery" },
+        { "name": "finishing-a-development-branch", "tag": "branch completion" },
+        { "name": "git-workflow-and-versioning", "tag": "version control" },
+        { "name": "ci-cd-and-automation", "tag": "build automation" },
+        { "name": "shipping-and-launch", "tag": "production deployment" }
+      ]
+    },
+    {
+      "id": "documentation-release",
+      "title_en": "Documentation & Release",
+      "title_ru": "Документация и Релиз",
+      "skills": [
+        { "name": "documentation-and-adrs", "tag": "architecture decisions" },
+        { "name": "deprecation-and-migration", "tag": "system transitions" },
+        { "name": "migration", "tag": "compatibility migrations" },
+        { "name": "graphify", "tag": "knowledge graphs" },
+        { "name": "constraint-driven-development", "tag": "quality standards" },
+        { "name": "source-driven-development", "tag": "documentation-based" }
+      ]
+    },
+    {
+      "id": "agents-orchestration",
+      "title_en": "Agents & Orchestration",
+      "title_ru": "Агенты и Оркестрация",
+      "skills": [
+        { "name": "using-agent-skills", "tag": "skill discovery" },
+        { "name": "using-superpowers", "tag": "session setup" },
+        { "name": "using-git-worktrees", "tag": "workspace isolation" },
+        { "name": "dispatching-parallel-agents", "tag": "parallel execution" },
+        { "name": "subagent-driven-development", "tag": "implementation plans" },
+        { "name": "executing-plans", "tag": "task execution" },
+        { "name": "context-engineering", "tag": "context optimization" },
+        { "name": "idea-refine", "tag": "idea development" },
+        { "name": "brainstorming", "tag": "creative sessions" },
+        { "name": "interview-me", "tag": "requirement extraction" },
+        { "name": "doubt-driven-development", "tag": "assumption testing" }
+      ]
+    },
+    {
+      "id": "tools-engineering",
+      "title_en": "Tools & Engineering",
+      "title_ru": "Инструменты и Инженерия",
+      "skills": [
+        { "name": "api-and-interface-design", "tag": "API contracts" },
+        { "name": "observability-and-instrumentation", "tag": "monitoring setup" },
+        { "name": "performance-optimization", "tag": "speed optimization" },
+        { "name": "opencode", "tag": "OpenCode platform" },
+        { "name": "report", "tag": "issue reporting" },
+        { "name": "cavecrew", "tag": "code assistance" },
+        { "name": "lean-build", "tag": "minimal implementation" },
+        { "name": "diagnosing-superpowers", "tag": "session debugging" }
+      ]
+    }
+  ]
+}
